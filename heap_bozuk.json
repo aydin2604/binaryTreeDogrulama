@@ -1,0 +1,2 @@
+{"root": "A", "nodes": {"A": ["B", "C"], "B": ["D", null], "C": ["F", "G"],
+ "D": [null, null], "F": [null, null], "G": [null, null]}}
